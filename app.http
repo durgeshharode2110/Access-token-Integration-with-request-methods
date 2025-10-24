@@ -1,0 +1,47 @@
+GET http://localhost:3000/user/
+
+###
+POST http://localhost:3000/register/
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6IkR1cmdlc2giLCJpYXQiOjE3NjEzMDA1NjF9.dXW3S3TY5si3I9_Zmatq2lDgXQhfwPbEIh_c2ySlFdc
+content-type:application/json 
+
+
+{
+    "username":"Hukumchand",
+    "name":"Hukumchnad Harode",
+    "password":"hukum@1975",
+    "gender":"male",
+    "location":"India"
+}
+
+###
+POST http://localhost:3000/login/ 
+Content-Type: application/json
+
+{
+  "username":"RaviJi",
+  "password":"ravi@1999"
+}
+
+### 
+PUT http://localhost:3000/change-password/
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6IlJhdmlKaSIsImlhdCI6MTc2MTMwNDA0M30.NQgl704qfAcu0rUjr7psxAwEO912Mjp091H5YpEanIU
+Content-type : application/json 
+
+{
+   
+
+  "username":"Durgesh",
+  "oldPassword":"durgesh@21"  ,
+  "newPassword":"durgesh21"
+}
+
+
+### 
+GET http://localhost:3000/states?offset=1&limit=10
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6IkR1cmdlc2giLCJpYXQiOjE3NjEzMDA1NjF9.dXW3S3TY5si3I9_Zmatq2lDgXQhfwPbEIh_c2ySlFdc
+
+
+### 
+GET http://localhost:3000/states?offset=1&limit=10
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6IlJhdmlKaSIsImlhdCI6MTc2MTMwNDA0M30.NQgl704qfAcu0rUjr7psxAwEO912Mjp091H5YpEanIU
